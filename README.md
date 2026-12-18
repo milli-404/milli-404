@@ -4,7 +4,7 @@
 
 ### Artificial Intelligence Engineer
 
-**Applied Machine Learning · LLM Systems · AI Reliability**
+
 
 Building practical AI systems through machine learning, intelligent applications, and engineering-focused research.
 
