@@ -40,21 +40,23 @@ An ambient clinical scribe prototype designed to convert doctor–patient conver
 
 [Explore repository](https://github.com/milli-404/CERTINOTE)
 
-### 02 — How Early Can We Tell?
-**Predicting multi-agent LLM failures from partial execution traces**
 
-An empirical investigation into whether failure annotations in multi-agent LLM systems can be predicted before an execution trace is complete.
+### 02 — QuantBrain
+**AI-based financial risk intelligence prototype**
 
-- Processes the MAST-Data dataset using Apache Spark.
-- Extracts partial traces at observation levels from 10% to 100%.
-- Uses TF-IDF and class-weighted Logistic Regression.
-- Evaluates cross-framework generalisation and mines failure-mode associations using FP-Growth.
+A research-oriented financial risk monitoring system exploring time-series modelling, market stress indicators, and scenario analysis.
 
-The experiments highlight why strong baselines and careful validation matter: trace length outperformed text-based prediction in cross-framework evaluation.
+- Designed around a 59-feature market data pipeline.
+- Includes a proposed CNN–LSTM–Attention multi-task architecture.
+- Explores risk scoring, regime detection, Monte Carlo scenarios, and explainability.
+- Includes a Dear PyGui dashboard concept.
 
-**Focus:** Multi-agent AI · Big Data · Predictive modelling · Model evaluation
+**Current limitation:** The repository documents the architecture, but its README notes that model weights remain random until the training pipeline completes successfully. Results should therefore not be interpreted as validated predictive performance.
 
-[Explore repository](https://github.com/milli-404/How_Early_Can_We_Tell-)
+**Focus:** Financial ML · Time-series analysis · Anomaly and risk modelling
+
+[Explore repository](https://github.com/milli-404/QUANT_BRAIN)
+
 
 ### 03 — MedGuideRAG
 **Retrieval-augmented generation for clinical guidelines**
@@ -72,22 +74,22 @@ A document-based RAG application exploring how LLM responses can be grounded in 
 
 [Explore repository](https://github.com/milli-404/MedGuideRAG)
 
-### 04 — QuantBrain
-**AI-based financial risk intelligence prototype**
 
-A research-oriented financial risk monitoring system exploring time-series modelling, market stress indicators, and scenario analysis.
+### 04 — How Early Can We Tell?
+**Predicting multi-agent LLM failures from partial execution traces**
 
-- Designed around a 59-feature market data pipeline.
-- Includes a proposed CNN–LSTM–Attention multi-task architecture.
-- Explores risk scoring, regime detection, Monte Carlo scenarios, and explainability.
-- Includes a Dear PyGui dashboard concept.
+An empirical investigation into whether failure annotations in multi-agent LLM systems can be predicted before an execution trace is complete.
 
-**Current limitation:** The repository documents the architecture, but its README notes that model weights remain random until the training pipeline completes successfully. Results should therefore not be interpreted as validated predictive performance.
+- Processes the MAST-Data dataset using Apache Spark.
+- Extracts partial traces at observation levels from 10% to 100%.
+- Uses TF-IDF and class-weighted Logistic Regression.
+- Evaluates cross-framework generalisation and mines failure-mode associations using FP-Growth.
 
-**Focus:** Financial ML · Time-series analysis · Anomaly and risk modelling
+The experiments highlight why strong baselines and careful validation matter: trace length outperformed text-based prediction in cross-framework evaluation.
 
-[Explore repository](https://github.com/milli-404/QUANT_BRAIN)
+**Focus:** Multi-agent AI · Big Data · Predictive modelling · Model evaluation
 
+[Explore repository](https://github.com/milli-404/How_Early_Can_We_Tell-)
 ---
 
 ## Technical Toolkit
