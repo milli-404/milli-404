@@ -26,22 +26,8 @@ I’m particularly interested in understanding how AI systems behave, evaluating
 
 ## Selected Work
 
-### 01 — CERTINOTE
-**Evidence-aware clinical documentation prototype**
 
-An ambient clinical scribe prototype designed to convert doctor–patient conversations into structured SOAP notes, with an additional verification layer.
-
-- Generates structured Subjective, Objective, Assessment, and Plan notes.
-- Checks generated claims against the original transcript.
-- Flags unsupported, contradicted, missing, or uncertain information.
-- Includes confidence indicators and informational billing suggestions for human review.
-
-**Focus:** Healthcare AI · LLM applications · Evidence verification · AI safety
-
-[Explore repository](https://github.com/milli-404/CERTINOTE)
-
-
-### 02 — QuantBrain
+### 01 — QuantBrain
 **AI-based financial risk intelligence prototype**
 
 A research-oriented financial risk monitoring system exploring time-series modelling, market stress indicators, and scenario analysis.
@@ -58,7 +44,7 @@ A research-oriented financial risk monitoring system exploring time-series model
 [Explore repository](https://github.com/milli-404/QUANT_BRAIN)
 
 
-### 03 — MedGuideRAG
+### 02 — MedGuideRAG
 **Retrieval-augmented generation for clinical guidelines**
 
 A document-based RAG application exploring how LLM responses can be grounded in retrieved clinical guideline content.
@@ -73,6 +59,21 @@ A document-based RAG application exploring how LLM responses can be grounded in 
 *Educational prototype only; not intended for clinical decision-making.*
 
 [Explore repository](https://github.com/milli-404/MedGuideRAG)
+
+
+### 03 — CERTINOTE
+**Evidence-aware clinical documentation prototype**
+
+An ambient clinical scribe prototype designed to convert doctor–patient conversations into structured SOAP notes, with an additional verification layer.
+
+- Generates structured Subjective, Objective, Assessment, and Plan notes.
+- Checks generated claims against the original transcript.
+- Flags unsupported, contradicted, missing, or uncertain information.
+- Includes confidence indicators and informational billing suggestions for human review.
+
+**Focus:** Healthcare AI · LLM applications · Evidence verification · AI safety
+
+[Explore repository](https://github.com/milli-404/CERTINOTE)
 
 
 
