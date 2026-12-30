@@ -75,21 +75,7 @@ A document-based RAG application exploring how LLM responses can be grounded in 
 [Explore repository](https://github.com/milli-404/MedGuideRAG)
 
 
-### 04 — How Early Can We Tell?
-**Predicting multi-agent LLM failures from partial execution traces**
 
-An empirical investigation into whether failure annotations in multi-agent LLM systems can be predicted before an execution trace is complete.
-
-- Processes the MAST-Data dataset using Apache Spark.
-- Extracts partial traces at observation levels from 10% to 100%.
-- Uses TF-IDF and class-weighted Logistic Regression.
-- Evaluates cross-framework generalisation and mines failure-mode associations using FP-Growth.
-
-The experiments highlight why strong baselines and careful validation matter: trace length outperformed text-based prediction in cross-framework evaluation.
-
-**Focus:** Multi-agent AI · Big Data · Predictive modelling · Model evaluation
-
-[Explore repository](https://github.com/milli-404/How_Early_Can_We_Tell-)
 ---
 
 ## Technical Toolkit
