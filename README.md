@@ -79,38 +79,45 @@ An ambient clinical scribe prototype designed to convert doctor–patient conver
 
 ---
 
-
 ## Technical Stack
 
 <table>
-  <tr>
-    <td width="28%"><strong>01 · PROGRAMMING</strong></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=python,c,cpp,java,mysql" alt="Python, C, C++, Java and MySQL" />
-    </td>
-  </tr>
-  <tr>
-    <td><strong>02 · AI / ML & LLMs</strong></td>
-    <td>
-      <img src="https://img.shields.io/badge/Machine%20Learning-Models-blue?style=for-the-badge" alt="Machine Learning" />
-      <img src="https://img.shields.io/badge/RAG-LLM%20Applications-purple?style=for-the-badge" alt="RAG" />
-      <img src="https://img.shields.io/badge/Embeddings-Semantic%20Search-teal?style=for-the-badge" alt="Embeddings and semantic search" />
-      <img src="https://img.shields.io/badge/TF--IDF-Text%20Modelling-orange?style=for-the-badge" alt="TF-IDF" />
-    </td>
-  </tr>
-  <tr>
-    <td><strong>03 · DATA & DEVELOPMENT</strong></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=spark,jupyter,vscode,git,github,googlecolab" alt="Apache Spark, Jupyter, VS Code, Git, GitHub and Google Colab" />>
-    </td>
-  </tr>
-  <tr>
-    <td><strong>04 · ROBOTICS</strong></td>
-    <td>
-      <img src="https://img.shields.io/badge/ABB-RobotStudio-red?style=for-the-badge" alt="ABB RobotStudio" />
-      <img src="https://img.shields.io/badge/Robotics-Simulation-darkgreen?style=for-the-badge" alt="Robotics simulation" />
-    </td>
-  </tr>
+<tr>
+<td width="28%"><strong>01 · PROGRAMMING</strong></td>
+<td>
+<img src="https://skillicons.dev/icons?i=python,c,cpp,java,mysql" alt="Python, C, C++, Java and MySQL" />
+</td>
+</tr>
+
+<tr>
+<td><strong>02 · AI / ML & LLMs</strong></td>
+<td>
+<img src="https://img.shields.io/badge/Machine_Learning-Models-blue?style=for-the-badge" alt="Machine Learning" />
+<img src="https://img.shields.io/badge/RAG-LLM_Applications-purple?style=for-the-badge" alt="RAG" />
+<img src="https://img.shields.io/badge/Embeddings-Semantic_Search-teal?style=for-the-badge" alt="Embeddings" />
+<img src="https://img.shields.io/badge/TF--IDF-Text_Modelling-orange?style=for-the-badge" alt="TF-IDF" />
+</td>
+</tr>
+
+<tr>
+<td><strong>03 · DATA & DEVELOPMENT</strong></td>
+<td>
+<img src="https://skillicons.dev/icons?i=vscode,git,github" alt="VS Code, Git and GitHub" />
+<br />
+<img src="https://img.shields.io/badge/Jupyter_Notebook-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter Notebook" />
+<img src="https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white" alt="Google Colab" />
+<img src="https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white" alt="Apache Spark" />
+<img src="https://img.shields.io/badge/Google_Antigravity-4285F4?style=for-the-badge" alt="Google Antigravity" />
+</td>
+</tr>
+
+<tr>
+<td><strong>04 · ROBOTICS</strong></td>
+<td>
+<img src="https://img.shields.io/badge/ABB-RobotStudio-red?style=for-the-badge" alt="ABB RobotStudio" />
+<img src="https://img.shields.io/badge/Robotics-Simulation-darkgreen?style=for-the-badge" alt="Robotics Simulation" />
+</td>
+</tr>
 </table>
 
 ## Current Focus
