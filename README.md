@@ -125,7 +125,7 @@ An ambient clinical scribe prototype designed to convert doctor–patient conver
 - Improving practical LLM engineering and RAG evaluation skills.
 - Exploring AI reliability and multi-agent system behaviour.
 - Strengthening machine learning experimentation and model evaluation.
-- Exploring the intersection of AI, robotics, and intelligent automation.
+- Exploring the intersection of AI, robotics, and intelligent automation along with security.
 
 ## Education
 
